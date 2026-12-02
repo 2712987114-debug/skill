@@ -1,5 +1,104 @@
 [
   {
+    "id": "gugu-01",
+    "title": "01 摆摊种子咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-01.webp",
+    "videoFileName": "portfolio/gugu-01.mp4"
+  },
+  {
+    "id": "gugu-03",
+    "title": "03 闪身步咕咕成片",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-03.webp",
+    "videoFileName": "portfolio/gugu-03.mp4"
+  },
+  {
+    "id": "gugu-05",
+    "title": "05 同学会+9闪光咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-05.webp",
+    "videoFileName": "portfolio/gugu-05.mp4"
+  },
+  {
+    "id": "gugu-06",
+    "title": "06 直播间带货咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-06.webp",
+    "videoFileName": "portfolio/gugu-06.mp4"
+  },
+  {
+    "id": "gugu-07",
+    "title": "07 药水摊烧心咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-07.webp",
+    "videoFileName": "portfolio/gugu-07.mp4"
+  },
+  {
+    "id": "gugu-08",
+    "title": "08 转职神殿咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-08.webp",
+    "videoFileName": "portfolio/gugu-08.mp4"
+  },
+  {
+    "id": "gugu-10",
+    "title": "10 咕咕抵房租",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-10.webp",
+    "videoFileName": "portfolio/gugu-10.mp4"
+  },
+  {
+    "id": "gugu-11",
+    "title": "11 婚宴拼咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-11.webp",
+    "videoFileName": "portfolio/gugu-11.mp4"
+  },
+  {
+    "id": "gugu-13",
+    "title": "13 奶茶店咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-13.webp",
+    "videoFileName": "portfolio/gugu-13.mp4"
+  },
+  {
+    "id": "gugu-14",
+    "title": "14 网吧通宵咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-14.webp",
+    "videoFileName": "portfolio/gugu-14.mp4"
+  },
+  {
+    "id": "gugu-15",
+    "title": "15 红毯咕咕",
+    "type": "咕咕鉴宝（真人）",
+    "category": "aiTeasers",
+    "group": "咕咕鉴宝（真人）",
+    "coverFileName": "portfolio/gugu-15.webp",
+    "videoFileName": "portfolio/gugu-15.mp4"
+  },
+  {
     "id": "film-06",
     "title": "第四集",
     "type": "传奇",
@@ -223,104 +322,5 @@
     "group": "音乐 MV",
     "coverFileName": "portfolio/film-23.webp",
     "videoFileName": "portfolio/film-23.mp4"
-  },
-  {
-    "id": "gugu-01",
-    "title": "01 摆摊种子咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-01.webp",
-    "videoFileName": "portfolio/gugu-01.mp4"
-  },
-  {
-    "id": "gugu-03",
-    "title": "03 闪身步咕咕成片",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-03.webp",
-    "videoFileName": "portfolio/gugu-03.mp4"
-  },
-  {
-    "id": "gugu-05",
-    "title": "05 同学会+9闪光咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-05.webp",
-    "videoFileName": "portfolio/gugu-05.mp4"
-  },
-  {
-    "id": "gugu-06",
-    "title": "06 直播间带货咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-06.webp",
-    "videoFileName": "portfolio/gugu-06.mp4"
-  },
-  {
-    "id": "gugu-07",
-    "title": "07 药水摊烧心咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-07.webp",
-    "videoFileName": "portfolio/gugu-07.mp4"
-  },
-  {
-    "id": "gugu-08",
-    "title": "08 转职神殿咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-08.webp",
-    "videoFileName": "portfolio/gugu-08.mp4"
-  },
-  {
-    "id": "gugu-10",
-    "title": "10 咕咕抵房租",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-10.webp",
-    "videoFileName": "portfolio/gugu-10.mp4"
-  },
-  {
-    "id": "gugu-11",
-    "title": "11 婚宴拼咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-11.webp",
-    "videoFileName": "portfolio/gugu-11.mp4"
-  },
-  {
-    "id": "gugu-13",
-    "title": "13 奶茶店咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-13.webp",
-    "videoFileName": "portfolio/gugu-13.mp4"
-  },
-  {
-    "id": "gugu-14",
-    "title": "14 网吧通宵咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-14.webp",
-    "videoFileName": "portfolio/gugu-14.mp4"
-  },
-  {
-    "id": "gugu-15",
-    "title": "15 红毯咕咕",
-    "type": "咕咕鉴宝（真人）",
-    "category": "aiTeasers",
-    "group": "咕咕鉴宝（真人）",
-    "coverFileName": "portfolio/gugu-15.webp",
-    "videoFileName": "portfolio/gugu-15.mp4"
   }
 ]

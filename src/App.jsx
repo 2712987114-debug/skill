@@ -196,7 +196,10 @@ function GalleryGroup({ title, label, assets, onSelect }) {
 export function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeAsset, setActiveAsset] = useState(null);
-  const [activeCategory, setActiveCategory] = useState(null);
+  const [activeCategory, setActiveCategory] = useState(() => {
+    if (new URLSearchParams(window.location.search).get("group") !== "gugu") return null;
+    return { title: "咕咕鉴宝（真人）", label: "AI预热视频", projects: portfolio.filter(project => project.group === "咕咕鉴宝（真人）") };
+  });
   const [activeProject, setActiveProject] = useState(null);
   const [content, setContent] = useState({ galleryAssets, projects: bundledProjects, siteMedia: {}, profile: {} });
   const [manifestReady, setManifestReady] = useState(false);
